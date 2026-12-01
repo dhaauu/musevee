@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "versionCode": 3,
-  "apkUrl": "https://github.com/dhaauu/musevee/releases/latest/download/MusEvee-v1.0.0-arm64.apk",
-  "fileSizeBytes": 26045390,
-  "sha256": "bec9efa3278acb6b53f8a7b1b1b0a4556065ea3895524af91456412f0fc27285",
+  "version": "1.0.1",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/dhaauu/musevee/releases/latest/download/MusEvee-v1.0.1-arm64.apk",
+  "fileSizeBytes": 26125026,
+  "sha256": "7d638d3e7b6acf888d29602be901207477aa9d6e979cf043d0ee1c093fb97a3c",
   "bannerUrl": "",
   "whatsNewTitle": {
     "id": "Fitur Utama",
@@ -11,14 +11,18 @@
   },
   "whatsNew": {
     "id": [
-      "Perbaikan isolasi sesi login Google, tambah multi-akun Google, logout, dan login Spotify menggunakan Google agar selalu segar tanpa otomatis masuk akun lama.",
-      "Pengerasan keamanan menyeluruh: enkripsi sesi akun Android Keystore AES-256-GCM, verifikasi SHA-256 & tanda tangan APK untuk pembaruan in-app.",
-      "Toggle \"Simpan juga ke YouTube Music\" saat impor playlist Spotify — tetap bisa impor secara lokal meski belum login Google."
+      "Widget Layar Utama Android (4×1 & 4×2): kontrol Play/Pause, Prev, dan Next langsung dari homescreen dengan desain full-bleed cover HD dan sinkronisasi real-time.",
+      "Smart Shuffle ✨: mode acak pintar dengan rekomendasi lagu yang selaras dari YouTube Music maupun koleksi lokal, lengkap dengan tombol cepat tambah (+) atau hapus (✕) di antrean.",
+      "Beranda & Library lebih rapi: tampilan carousel horizontal Library dengan pemisahan playlist lokal & YouTube Music, serta cache beranda yang tersimpan agar For You langsung siap saat aplikasi dibuka.",
+      "Streaming lebih mulus & cover lebih tajam: ganti lagu lebih responsif tanpa patah-patah, ditambah peningkatan otomatis artwork hingga resolusi HD di Now Playing dan widget.",
+      "Antrean & pencarian lebih nyaman: memilih lagu hasil pencarian kini tetap mengantrekan seluruh koleksi, menu Queue langsung membuka tepat di lagu yang sedang diputar, dan keyboard otomatis menutup."
     ],
     "en": [
-      "Fixed WebView session isolation for Google sign-in, adding multiple Google accounts, logout, and Spotify login with Google so stale accounts never auto-login.",
-      "Comprehensive security hardening: Android Keystore AES-256-GCM account session encryption plus SHA-256 and APK signature verification for in-app updates.",
-      "\"Also save to YouTube Music\" toggle when importing Spotify playlists — import locally even without signing in to Google."
+      "Android Home Screen Widgets (4×1 & 4×2): control Play/Pause, Prev, and Next right from your homescreen with a full-bleed HD cover design and real-time sync.",
+      "Smart Shuffle ✨: smart shuffle mode with tailored recommendations from YouTube Music and your local library, plus quick add (+) and remove (✕) actions in the queue.",
+      "Cleaner Library & faster Home: horizontal Library carousel separating local and YouTube Music playlists, plus persistent Home Discovery caching so For You loads reliably on startup.",
+      "Smoother streaming & sharper artwork: smoother track switching without frame drops, along with automatic HD artwork upgrades in Now Playing and widgets.",
+      "Better queue & search flow: picking a song from search now queues the full collection, the Queue opens directly at the currently playing track, and the keyboard dismisses automatically."
     ]
   },
   "releaseNotesUrl": "https://github.com/dhaauu/musevee/releases/latest"
