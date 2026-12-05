@@ -14,7 +14,7 @@ Pemutar musik *hybrid* modern untuk Android yang menggabungkan koleksi lagu loka
 
 ## Cara Memasang di Android
 
-1. Unduh file **`MusEvee-v1.0.0-arm64.apk`** dari halaman [Releases](https://github.com/dhaauu/musevee/releases/latest) atau langsung melalui [Website Resmi](https://dhaauu.github.io/musevee/#download).
+1. Unduh file **`MusEvee-v1.1.0-arm64.apk`** dari halaman [Releases](https://github.com/dhaauu/musevee/releases/latest) atau langsung melalui [Website Resmi](https://dhaauu.github.io/musevee/#download).
 2. Buka file APK dan izinkan **Pasang aplikasi tidak dikenal** (*Install unknown apps*) untuk browser atau file manager.
 3. Jalankan MusEvee dan izinkan akses audio lokal untuk mulai memutar musik offline maupun online.
 

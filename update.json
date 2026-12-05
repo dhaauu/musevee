@@ -1,28 +1,28 @@
 {
-  "version": "1.0.1",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/dhaauu/musevee/releases/latest/download/MusEvee-v1.0.1-arm64.apk",
-  "fileSizeBytes": 26125026,
-  "sha256": "7d638d3e7b6acf888d29602be901207477aa9d6e979cf043d0ee1c093fb97a3c",
-  "bannerUrl": "",
+  "version": "1.1.0",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/dhaauu/musevee/releases/latest/download/MusEvee-v1.1.0-arm64.apk",
+  "fileSizeBytes": 26517282,
+  "sha256": "73cc4c7566a746a05e4b52522ca81f4b914fecb306ef2673dceac97f6b1e3859",
+  "bannerUrl": "https://dhaauu.github.io/musevee/assets/banner-v1.1.0.jpg",
   "whatsNewTitle": {
     "id": "Fitur Utama",
     "en": "Top Features"
   },
   "whatsNew": {
     "id": [
-      "Widget Layar Utama Android (4×1 & 4×2): kontrol Play/Pause, Prev, dan Next langsung dari homescreen dengan desain full-bleed cover HD dan sinkronisasi real-time.",
-      "Smart Shuffle ✨: mode acak pintar dengan rekomendasi lagu yang selaras dari YouTube Music maupun koleksi lokal, lengkap dengan tombol cepat tambah (+) atau hapus (✕) di antrean.",
-      "Beranda & Library lebih rapi: tampilan carousel horizontal Library dengan pemisahan playlist lokal & YouTube Music, serta cache beranda yang tersimpan agar For You langsung siap saat aplikasi dibuka.",
-      "Streaming lebih mulus & cover lebih tajam: ganti lagu lebih responsif tanpa patah-patah, ditambah peningkatan otomatis artwork hingga resolusi HD di Now Playing dan widget.",
-      "Antrean & pencarian lebih nyaman: memilih lagu hasil pencarian kini tetap mengantrekan seluruh koleksi, menu Queue langsung membuka tepat di lagu yang sedang diputar, dan keyboard otomatis menutup."
+      "Recap '26 & Story Interaktif: nikmati kilas balik musik tahunan 10 slide lengkap dengan cuplikan lagu otomatis, kartu Collector Pass efek gyro, dan ekspor poster siap bagikan.",
+      "Daily Spark & Pemulihan Streak: bangun kebiasaan dengar musik 5 menit tiap hari dengan 7 tier animasi api, galeri Spark styles, dan pemulihan otomatis 1 hari terlewat hingga 5x/bulan.",
+      "Halaman Recap 100% On-Device: pantau statistik Mingguan, Bulanan, dan Tahunan lengkap dengan foto artis otomatis, tag genre, serta ekspor/impor riwayat portabel.",
+      "Beranda Lebih Segar & Halus: carousel 3 banner baru (Recap '26, Recap Bulanan, Spark Harian) dan animasi pull-to-refresh yang lebih responsif.",
+      "Sinkronisasi YouTube Music Lebih Konsisten: perbaikan penambahan lagu online ke playlist YTM, urutan & jumlah lagu lintas perangkat, serta pembersihan playlist yatim."
     ],
     "en": [
-      "Android Home Screen Widgets (4×1 & 4×2): control Play/Pause, Prev, and Next right from your homescreen with a full-bleed HD cover design and real-time sync.",
-      "Smart Shuffle ✨: smart shuffle mode with tailored recommendations from YouTube Music and your local library, plus quick add (+) and remove (✕) actions in the queue.",
-      "Cleaner Library & faster Home: horizontal Library carousel separating local and YouTube Music playlists, plus persistent Home Discovery caching so For You loads reliably on startup.",
-      "Smoother streaming & sharper artwork: smoother track switching without frame drops, along with automatic HD artwork upgrades in Now Playing and widgets.",
-      "Better queue & search flow: picking a song from search now queues the full collection, the Queue opens directly at the currently playing track, and the keyboard dismisses automatically."
+      "Recap '26 & Interactive Story: relive your music year across 10 slides with automatic song previews, a gyro-reactive Collector Pass card, and shareable posters.",
+      "Daily Spark & Streak Recovery: build a 5-minute daily listening streak with 7 animated flame tiers, a Spark styles gallery, and up to 5 monthly missed-day recoveries.",
+      "100% On-Device Recap Dashboard: explore Weekly, Monthly, and Yearly stats with automatic artist photos, genre tags, and portable JSON backup & restore.",
+      "Fresher & Smoother Home: new 3-slide Home carousel (Recap '26, Monthly Recap, Daily Spark) with smoother pull-to-refresh and cover fade-ins.",
+      "More Reliable YouTube Music Sync: fixed online track additions to YTM playlists, aligned cross-device track order and counts, and cleaned up deleted playlists."
     ]
   },
   "releaseNotesUrl": "https://github.com/dhaauu/musevee/releases/latest"
